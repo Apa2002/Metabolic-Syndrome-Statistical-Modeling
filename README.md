@@ -394,4 +394,4 @@ for the project code.
 For questions or difficulties implementing the analysis workflow, please
 contact:
 
-**Email:** \[YOUR_GMAIL_ADDRESS\]
+**Email:** \[pasand.arezoo@gmail.com\]
